@@ -12,6 +12,7 @@ android/local.properties
 android/app/build/
 android/build/
 android/.cxx/
+android/app/.cxx/
 *.apk
 *.aab
 *.keystore
@@ -19,5 +20,3 @@ android/.cxx/
 !.env.example
 .vscode/*
 !.vscode/extensions.json
-android/.cxx/
-android/app/.cxx/
