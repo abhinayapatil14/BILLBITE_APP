@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "prefabPath": "C:\\Users\\Asus\\.gradle\\caches\\modules-2\\files-2.1\\com.google.prefab\\cli\\2.1.0\\aa32fec809c44fa531f01dcfb739b5b3304d3050\\cli-2.1.0-all.jar",
+  "packages": [
+    "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\997765bdd1f2d4946e2b31b8ef6fc1bd\\transformed\\react-android-0.89.0-debug\\prefab",
+    "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\3f34394e1eba933495dacbbb5b6ee651\\transformed\\fbjni-0.8.1\\prefab",
+    "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\a25e19c95be0f5d6dfbe5842812f4551\\transformed\\hermes-android-260318099.0.9-debug\\prefab"
+  ]
+}

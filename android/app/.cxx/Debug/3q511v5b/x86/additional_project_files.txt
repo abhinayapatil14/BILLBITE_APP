@@ -1,0 +1,4 @@
+C:\Users\Asus\Desktop\WORKSHOP\BUILD\app_name\android\app\.cxx\Debug\3q511v5b\x86\RNFBAppTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBAppTurboModules.dir\RNFBAppTurboModules-generated.cpp.o
+C:\Users\Asus\Desktop\WORKSHOP\BUILD\app_name\android\app\.cxx\Debug\3q511v5b\x86\RNFBAuthTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBAuthTurboModules.dir\RNFBAuthTurboModules-generated.cpp.o
+C:\Users\Asus\Desktop\WORKSHOP\BUILD\app_name\android\app\.cxx\Debug\3q511v5b\x86\RNFBFirestoreTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBFirestoreTurboModules.dir\RNFBFirestoreTurboModules-generated.cpp.o
+C:\Users\Asus\Desktop\WORKSHOP\BUILD\app_name\android\app\.cxx\Debug\3q511v5b\x86\CMakeFiles\reactnative_pch.dir\cmake_pch.hxx

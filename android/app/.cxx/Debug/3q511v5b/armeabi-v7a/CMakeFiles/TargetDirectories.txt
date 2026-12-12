@@ -1,0 +1,16 @@
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/CMakeFiles/appmodules.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/CMakeFiles/reactnative_pch.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBAppTurboModules_autolinked_build/CMakeFiles/react_codegen_RNFBAppTurboModules.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBAppTurboModules_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBAppTurboModules_autolinked_build/CMakeFiles/rebuild_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBAuthTurboModules_autolinked_build/CMakeFiles/react_codegen_RNFBAuthTurboModules.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBAuthTurboModules_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBAuthTurboModules_autolinked_build/CMakeFiles/rebuild_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBFirestoreTurboModules_autolinked_build/CMakeFiles/react_codegen_RNFBFirestoreTurboModules.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBFirestoreTurboModules_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/RNFBFirestoreTurboModules_autolinked_build/CMakeFiles/rebuild_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Desktop/WORKSHOP/BUILD/app_name/android/app/.cxx/Debug/3q511v5b/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir

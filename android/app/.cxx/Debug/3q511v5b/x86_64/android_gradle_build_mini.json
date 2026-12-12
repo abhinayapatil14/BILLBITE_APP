@@ -1,0 +1,67 @@
+{
+  "buildFiles": [
+    "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\node_modules\\@react-native-firebase\\app\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\app\\generated\\jni\\CMakeLists.txt",
+    "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\node_modules\\@react-native-firebase\\auth\\android\\src\\main\\java\\io\\invertase\\firebase\\auth\\generated\\jni\\CMakeLists.txt",
+    "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\node_modules\\@react-native-firebase\\firestore\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\firestore\\generated\\jni\\CMakeLists.txt",
+    "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\node_modules\\react-native-safe-area-context\\android\\src\\main\\jni\\CMakeLists.txt",
+    "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\node_modules\\react-native\\ReactAndroid\\cmake-utils\\default-app-setup\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\Asus\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\android\\app\\.cxx\\Debug\\3q511v5b\\x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\Asus\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\android\\app\\.cxx\\Debug\\3q511v5b\\x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "react_codegen_RNFBAuthTurboModules::@27aa017f7fe35a7099bd": {
+      "artifactName": "react_codegen_RNFBAuthTurboModules",
+      "abi": "x86_64",
+      "runtimeFiles": []
+    },
+    "react_codegen_safeareacontext::@7984cd80db47aa7b952a": {
+      "artifactName": "react_codegen_safeareacontext",
+      "abi": "x86_64",
+      "output": "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\android\\app\\build\\intermediates\\cxx\\Debug\\3q511v5b\\obj\\x86_64\\libreact_codegen_safeareacontext.so",
+      "runtimeFiles": [
+        "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\3f34394e1eba933495dacbbb5b6ee651\\transformed\\fbjni-0.8.1\\prefab\\modules\\fbjni\\libs\\android.x86_64\\libfbjni.so",
+        "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\997765bdd1f2d4946e2b31b8ef6fc1bd\\transformed\\react-android-0.89.0-debug\\prefab\\modules\\jsi\\libs\\android.x86_64\\libjsi.so",
+        "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\997765bdd1f2d4946e2b31b8ef6fc1bd\\transformed\\react-android-0.89.0-debug\\prefab\\modules\\reactnative\\libs\\android.x86_64\\libreactnative.so"
+      ]
+    },
+    "react_codegen_RNFBAppTurboModules::@a0d44c1163aba7af3ea1": {
+      "artifactName": "react_codegen_RNFBAppTurboModules",
+      "abi": "x86_64",
+      "runtimeFiles": []
+    },
+    "reactnative_pch::@6890427a1f51a3e7e1df": {
+      "artifactName": "reactnative_pch",
+      "abi": "x86_64",
+      "output": "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\android\\app\\.cxx\\Debug\\3q511v5b\\x86_64\\libreactnative_pch.a",
+      "runtimeFiles": []
+    },
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "artifactName": "appmodules",
+      "abi": "x86_64",
+      "output": "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\android\\app\\build\\intermediates\\cxx\\Debug\\3q511v5b\\obj\\x86_64\\libappmodules.so",
+      "runtimeFiles": [
+        "C:\\Users\\Asus\\Desktop\\WORKSHOP\\BUILD\\app_name\\android\\app\\build\\intermediates\\cxx\\Debug\\3q511v5b\\obj\\x86_64\\libreact_codegen_safeareacontext.so",
+        "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\3f34394e1eba933495dacbbb5b6ee651\\transformed\\fbjni-0.8.1\\prefab\\modules\\fbjni\\libs\\android.x86_64\\libfbjni.so",
+        "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\997765bdd1f2d4946e2b31b8ef6fc1bd\\transformed\\react-android-0.89.0-debug\\prefab\\modules\\jsi\\libs\\android.x86_64\\libjsi.so",
+        "C:\\Users\\Asus\\.gradle\\caches\\9.4.1\\transforms\\997765bdd1f2d4946e2b31b8ef6fc1bd\\transformed\\react-android-0.89.0-debug\\prefab\\modules\\reactnative\\libs\\android.x86_64\\libreactnative.so"
+      ]
+    },
+    "react_codegen_RNFBFirestoreTurboModules::@57d2c007211595d8fccf": {
+      "artifactName": "react_codegen_RNFBFirestoreTurboModules",
+      "abi": "x86_64",
+      "runtimeFiles": []
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "525876400396",
+    "project_id": "billbite-42aae",
+    "storage_bucket": "billbite-42aae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525876400396:android:3ed1890d76365fe5d2f929",
+        "android_client_info": {
+          "package_name": "com.app.name"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "525876400396-f1et8tf9t8jvgg86q364f5hq4r4m25kv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm8MC6gtwDx2eg5xoTb-eTPivcywY7UvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "525876400396-f1et8tf9t8jvgg86q364f5hq4r4m25kv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

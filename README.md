@@ -4,6 +4,16 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
+## Firebase setup
+
+The Android Firebase configuration is `android/app/google-services.json`. In the Firebase console for project `billbite-42aae`:
+
+1. Enable **Email/Password** under Authentication → Sign-in method.
+2. Create a Cloud Firestore database.
+3. Publish the included `firestore.rules` (or run `firebase deploy --only firestore:rules` after installing and signing into the Firebase CLI).
+
+Accounts use Firebase Authentication. Profile details and each account's subscriptions and tracked deals are stored under that account's UID in Firestore. The Android app requires a rebuild after native Firebase setup. For iOS, add the matching `GoogleService-Info.plist` to the iOS app target before building.
+
 ## Step 1: Start Metro
 
 First, you will need to run **Metro**, the JavaScript build tool for React Native.
